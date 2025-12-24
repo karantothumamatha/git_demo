@@ -3,3 +3,4 @@ line-2:this is a text
 line-3:practice staging area
 line-4:add and delete lines
 line-5:use reset,hard,soft
+lin-6:open github 
