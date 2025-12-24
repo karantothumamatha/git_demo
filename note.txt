@@ -1,0 +1,5 @@
+line-1:hello git
+line-2:this is a text
+line-3:practice staging area
+line-4:add and delete lines
+line-5:use reset,hard,soft
